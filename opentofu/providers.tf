@@ -17,4 +17,9 @@ provider "incus" {
     address  = "https://docker.io"
     protocol = "oci"
   }
+
+  remote {
+    name    = var.incus_remote
+    address = var.incus_address
+  }
 }

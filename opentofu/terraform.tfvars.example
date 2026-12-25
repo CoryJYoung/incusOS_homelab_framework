@@ -2,3 +2,4 @@ incus_remote = "remote_PC" # What incus knows your remote server as.
 config_pool = "data" # Pool name for settings / configs / databases
 bulk_pool = "tank" # Pool name for bulk storage
 lan_bridge = "eno1" # Name of lan connection incus knows of 
+incus_address = "https://192.68.0.XXX" # remote IncusOS server IP

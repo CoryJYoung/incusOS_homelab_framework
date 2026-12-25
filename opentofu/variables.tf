@@ -20,3 +20,7 @@ variable "lan_bridge" {
   type        = string
 }
 
+variable "incus_address" {
+  description = "The address of the Incus remote."
+  type        = string
+}
