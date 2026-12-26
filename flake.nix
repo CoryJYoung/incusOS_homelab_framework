@@ -8,6 +8,10 @@
     let
       system = "x86_64-linux";
       pkgs = nixpkgs.legacyPackages.${system};
+      machine = file: nixpkgs.lib.nixosSystem {
+        inherit system;
+        modules = [ file ];
+      };
     in
     {
       devShells.${system}.default = pkgs.mkShell {
@@ -16,6 +20,9 @@
           pkgs.incus.client
           pkgs.nixos-rebuild-ng
         ];
+      };
+      nixosConfigurations = {
+        jellyfin = machine ./nix/hosts/jellyfin.nix;
       };
     };
 }
