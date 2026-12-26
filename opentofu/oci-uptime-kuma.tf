@@ -19,13 +19,13 @@ resource "incus_instance" "uptime_kuma" {
     }
   }
 
-  device {
+  device { # Fixed MAC, so a router reservation survives updates
     name = "eth0"
     type = "nic"
     properties = {
       nictype = "bridged"
       parent  = var.lan_bridge
-      hwaddr  = "02:01:45:20:20:01"
+      hwaddr  = "02:01:45:20:20:01" # change between instances
     }
   }
 }
