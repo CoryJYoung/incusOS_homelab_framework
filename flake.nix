@@ -25,6 +25,7 @@
         jellyfin = machine ./nix/hosts/jellyfin.nix;
         adguard = machine ./nix/hosts/adguard.nix;
         forgejo = machine ./nix/hosts/forgejo.nix;
+        immich = machine ./nix/hosts/immich.nix;
       };
     };
 }
