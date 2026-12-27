@@ -23,6 +23,7 @@
       };
       nixosConfigurations = {
         jellyfin = machine ./nix/hosts/jellyfin.nix;
+        adguard = machine ./nix/hosts/adguard.nix;
       };
     };
 }
