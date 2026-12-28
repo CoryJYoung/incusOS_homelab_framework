@@ -176,3 +176,7 @@ that file, so keep a copy somewhere safe.
   Anyone on your network can also register an account.
 - **AdGuard Home** isn't blocking anything yet. Its DNS port is closed until you
   open port 53 in `nix/hosts/adguard.nix` and point your devices at it.
+
+## License
+
+[MIT](LICENSE)
