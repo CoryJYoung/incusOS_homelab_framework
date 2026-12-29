@@ -81,6 +81,7 @@ With only one pool, use it for both.
 ```bash
 cd opentofu
 tofu init
+tofu plan
 tofu apply
 cd ..
 ```
