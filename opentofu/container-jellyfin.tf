@@ -29,6 +29,16 @@ resource "incus_instance" "jellyfin" {
     }
   }
 
+  # Optional: hardware transcoding. Uncomment only if your server has a GPU and
+  # the IncusOS "gpu-support" application, and see nix/hosts/jellyfin.nix.
+  # device {
+  #   name = "gpu"
+  #   type = "gpu"
+  #   properties = {
+  #     gid = "303" # the "render" group in NixOS
+  #   }
+  # }
+
   device { # Fixed MAC, so a router reservation survives updates
     name = "eth0"
     type = "nic"
